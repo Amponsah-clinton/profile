@@ -9,7 +9,10 @@ from django.shortcuts import redirect, render
 from django.urls import reverse
 
 from website import admin_db
-from storage3.exceptions import StorageApiError
+try:  # storage3 >= 0.10
+    from storage3.exceptions import StorageApiError
+except ImportError:  # storage3 < 0.10
+    from storage3.utils import StorageException as StorageApiError
 
 from website.storage_helpers import upload_profile_cv, upload_profile_photo
 from website.dashboard_forms import (
