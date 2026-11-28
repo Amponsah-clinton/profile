@@ -383,6 +383,28 @@ REFERENCES_CONTENT = (
     '<a href="mailto:joseph.owusu@uenr.edu">joseph.owusu@uenr.edu</a>'
 )
 
+MEDIA_CONTENT = (
+    'Selected public commentary on artificial intelligence, digital trust, and technology policy in '
+    'Ghana, written for a general readership. These are opinion pieces in the national press and are '
+    'not peer-reviewed; refereed work is listed under Publications.\n\n'
+    '<strong>&ldquo;The Silent Rise of AI-Generated Content&rdquo;</strong> &mdash; <em>Modern '
+    'Ghana</em>. On labelling synthetic media, accessible reporting channels, and open editorial '
+    'standards as defences for public trust. '
+    '<a href="https://www.modernghana.com/news/1539377/the-silent-rise-of-ai-generated-content-can-ghana.html" '
+    'rel="noopener noreferrer">Read the article</a>\n\n'
+    '<strong>&ldquo;Artificial Intelligence and Ghana&rsquo;s Future: Are We Ready or Just '
+    'Excited?&rdquo;</strong> &mdash; <em>Modern Ghana</em>. On the gap between national enthusiasm '
+    'for AI and national readiness for it, covering equitable access, curriculum reform, local-language '
+    'datasets, and data governance. '
+    '<a href="https://www.modernghana.com/news/1505146/artificial-intelligence-and-ghanas-future-are.html" '
+    'rel="noopener noreferrer">Read the article</a>\n\n'
+    '<strong>&ldquo;Can We Trust AI with the Truth? Ghana Stands at a Digital Crossroads&rdquo;</strong> '
+    '&mdash; <em>Modern Ghana</em>. On generative AI, misinformation, and the erosion of visual evidence '
+    'as a basis for public truth. '
+    '<a href="https://www.modernghana.com/news/1481941/can-we-trust-ai-with-the-truth-ghana-stands-at.html" '
+    'rel="noopener noreferrer">Read the article</a>'
+)
+
 SECTIONS = [
     {'id': 'biography', 'label': 'Biography', 'url_name': 'biography'},
     {'id': 'news', 'label': 'News', 'url_name': 'news'},

@@ -105,6 +105,7 @@ class Command(BaseCommand):
             ('projects', 'Projects', 'fa-diagram-project', 46, defaults.PROJECTS_CONTENT),
             ('skills', 'Skills', 'fa-screwdriver-wrench', 47, defaults.SKILLS_CONTENT),
             ('honors', 'Honors', 'fa-award', 65, defaults.HONORS_CONTENT),
+            ('media', 'Media & Commentary', 'fa-pen-nib', 75, defaults.MEDIA_CONTENT),
             ('references', 'References', 'fa-address-book', 80, defaults.REFERENCES_CONTENT),
         ]
         for slug, label, icon, sort_order, content in custom_pages:
