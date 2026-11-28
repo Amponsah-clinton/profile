@@ -1,12 +1,16 @@
 <section class="section page-section" tabindex="-1">
   <h2 class="section-title"><span>{{ page_title }}</span></h2>
-  {% if profile.scholar_url %}
-    <p class="section-note">
-      A complete list is available on
-      <a href="{{ profile.scholar_url }}" rel="noopener noreferrer">Google Scholar</a>.
-      Representative works are listed below.
-    </p>
-  {% endif %}
+  <p class="section-note">
+    Author name in <strong>bold</strong>.
+    {% if profile.scholar_url %}
+      A complete and continuously updated list is available on
+      <a href="{{ profile.scholar_url }}" rel="noopener noreferrer">Google Scholar</a>{% if profile.orcid_url %}
+      and <a href="{{ profile.orcid_url }}" rel="noopener noreferrer">ORCID</a>{% endif %}.
+    {% elif profile.orcid_url %}
+      A complete and continuously updated record is available on
+      <a href="{{ profile.orcid_url }}" rel="noopener noreferrer">ORCID</a>.
+    {% endif %}
+  </p>
 
   {% if publications_journal %}
     <h3 class="subsection-title">Journal Articles</h3>

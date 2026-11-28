@@ -11,7 +11,7 @@
       <div class="identity-text">
         <h1 class="name"><a href="{% url 'site_home' %}">{{ profile.full_name }}</a></h1>
         {% if profile.name_alt %}
-          <p class="name-alt" lang="zh">{{ profile.name_alt }}</p>
+          <p class="name-alt">{{ profile.name_alt }}</p>
         {% endif %}
         {% if profile.title %}
           <p class="title">{{ profile.title }}</p>

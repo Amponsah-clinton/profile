@@ -215,8 +215,8 @@ function mkEducation(s, items) {
 function mkPublications(s, items) {
   const grouped = { journal: [], conference: [], workshop: [] };
   for (const p of items) if (grouped[p.pub_type]) grouped[p.pub_type].push(p);
-  const typeLabels = { journal: 'Journal Articles', conference: 'Conference Papers', workshop: 'Workshop & Demo Papers' };
-  let html = `<p class="section-note">Representative works listed below.</p>`;
+  const typeLabels = { journal: 'Journal Articles', conference: 'Conference Papers', workshop: 'Preprints' };
+  let html = `<p class="section-note">Author name in <strong>bold</strong>.</p>`;
   for (const [type, label] of Object.entries(typeLabels)) {
     if (!grouped[type].length) continue;
     html += `<h3 class="subsection-title">${label}</h3><ol class="pub-list">`;

@@ -4,8 +4,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="{{ profile.full_name }} — {{ profile.title }}, {{ profile.university }}.">
+  <meta name="description" content="{{ profile.full_name }} — {{ profile.title }}, {{ profile.department_1 }}, {{ profile.university }}, {{ profile.address }}. Research in artificial intelligence, intelligent communication networks, and the Internet of Things.">
   <title>{{ profile.full_name }} | {{ page_title }}</title>
+  <link rel="canonical" href="{{ request.build_absolute_uri }}">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="{{ profile.full_name }}">
+  <meta property="og:title" content="{{ profile.full_name }} | {{ page_title }}">
+  <meta property="og:description" content="{{ profile.title }}, {{ profile.university }}.">
+  <meta property="og:url" content="{{ request.build_absolute_uri }}">
+  {% if profile.photo_url %}<meta property="og:image" content="{{ profile.photo_url }}">{% endif %}
+  <meta name="twitter:card" content="summary">
+
+  {# Scholarly metadata: lets search engines and academic indexers resolve this
+     page to a named researcher with an ORCID, rather than to an anonymous page. #}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "{{ profile.full_name|escapejs }}",
+    "jobTitle": "{{ profile.title|escapejs }}",
+    "email": "mailto:{{ profile.email|escapejs }}",
+    {% if profile.photo_url %}"image": "{{ profile.photo_url|escapejs }}",{% endif %}
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "{{ profile.university|escapejs }}",
+      {% if profile.department_1 %}"department": {"@type": "Organization", "name": "{{ profile.department_1|escapejs }}"},{% endif %}
+      "address": "{{ profile.address|escapejs }}"
+    },
+    {% if profile.orcid_url %}"identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "{{ profile.orcid_url|escapejs }}"},{% endif %}
+    "knowsAbout": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Deep Reinforcement Learning",
+      "Software-Defined Networking",
+      "Intelligent Traffic Engineering",
+      "Energy-Efficient Network Optimization",
+      "Wireless Communications",
+      "Internet of Things",
+      "Network Security"
+    ],
+    "url": "{{ request.build_absolute_uri|escapejs }}"{% spaceless %}
+    {% if profile.orcid_url %},"sameAs":["{{ profile.orcid_url|escapejs }}"
+      {% if profile.scholar_url %},"{{ profile.scholar_url|escapejs }}"{% endif %}
+      {% if profile.researchgate_url %},"{{ profile.researchgate_url|escapejs }}"{% endif %}
+      {% if profile.linkedin_url %},"{{ profile.linkedin_url|escapejs }}"{% endif %}
+      {% if profile.github_url %},"{{ profile.github_url|escapejs }}"{% endif %}
+    ]{% endif %}{% endspaceless %}
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@700&display=swap" rel="stylesheet">
