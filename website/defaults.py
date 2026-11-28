@@ -70,16 +70,18 @@ PROFILE = {
 }
 
 NEWS = [
+    {'event_date': '2026-10-02', 'body': 'Co-authored &ldquo;Who bears the cost of fairness? Empirical evidence from a cross-regional bias detection and mitigation pipeline in machine learning&rdquo; in <em>SAP Social AI</em>, 2, 102.'},
     {'event_date': '2026-10-01', 'body': 'Presented &ldquo;Deep Reinforcement Learning-Based Resource Allocation for mmWave 6G IoT Networks&rdquo; at the 2026 International Conference on Emerging Trends in Engineering and Computing (ETECOM).'},
     {'event_date': '2026-10-01', 'body': 'Co-authored paper &ldquo;Deep Reinforcement Learning for City-Scale Adaptive Traffic Signal Coordination in Mixed Human&ndash;Autonomous Road Networks&rdquo; presented at the 2026 IEEE Global Emerging Technologies Conference (IEEE&ndash;iGET), Irvine, California.'},
-    {'event_date': '2026-09-15', 'body': 'Co-authored &ldquo;Runtime detection of attacks and misconfigurations in cloud-native Kubernetes environments using eBPF network telemetry&rdquo; published in the <em>Journal in Computer Virology and Hacking Techniques</em>, 22, Article 89.'},
+    {'event_date': '2026-09-26', 'body': 'Co-authored &ldquo;Runtime detection of attacks and misconfigurations in cloud-native Kubernetes environments using eBPF network telemetry&rdquo; published in the <em>Journal in Computer Virology and Hacking Techniques</em>, 22, Article 89.'},
     {'event_date': '2026-09-01', 'body': 'Served as a conference peer reviewer for the IEEE 4th International Conference on Artificial Intelligence, Blockchain and Internet of Things (AIBThings 2026).'},
-    {'event_date': '2026-08-01', 'body': 'Co-authored &ldquo;Hybrid quantum&ndash;classical AI models for secure communications: A systematic review&rdquo; in the <em>Journal of Electrical Systems and Information Technology</em>, 13, Article 86.'},
-    {'event_date': '2026-07-15', 'body': 'Co-authored &ldquo;Safety-aware multi-robot coordination in industrial cyber-physical systems using potential fields and handcrafted communication&rdquo; in <em>Discover Robotics</em>, 2, Article 25.'},
-    {'event_date': '2026-07-01', 'body': 'Published &ldquo;Performance evaluation of load balancing algorithms in software-defined networks under dynamic traffic conditions&rdquo; in the <em>International Journal of Computers and Applications</em>, 48(9), 730&ndash;747.'},
-    {'event_date': '2026-06-01', 'body': 'Published &ldquo;Toward transparent intrusion detection systems: An explainable AI approach for network security&rdquo; in the <em>Journal of Information Technology, Cybersecurity, and Artificial Intelligence</em>, 3(4), 135&ndash;148.'},
+    {'event_date': '2026-08-28', 'body': 'Co-authored &ldquo;Hybrid quantum&ndash;classical AI models for secure communications: A systematic review&rdquo; in the <em>Journal of Electrical Systems and Information Technology</em>, 13, Article 86.'},
+    {'event_date': '2026-08-24', 'body': 'Co-authored &ldquo;Safety-aware multi-robot coordination in industrial cyber-physical systems using potential fields and handcrafted communication&rdquo; in <em>Discover Robotics</em>, 2, Article 25.'},
+    {'event_date': '2026-08-20', 'body': 'Published &ldquo;Performance evaluation of load balancing algorithms in software-defined networks under dynamic traffic conditions&rdquo; in the <em>International Journal of Computers and Applications</em>, 48(9), 730&ndash;747.'},
+    {'event_date': '2026-08-16', 'body': 'Co-authored &ldquo;Performance evaluation of post-quantum cryptography in IoT-based cyber-physical systems&rdquo; in <em>Cyber-Physical Systems</em>.'},
+    {'event_date': '2026-07-31', 'body': 'Published &ldquo;Toward transparent intrusion detection systems: An explainable AI approach for network security&rdquo; in the <em>Journal of Information Technology, Cybersecurity, and Artificial Intelligence</em>, 3(4), 135&ndash;148.'},
+    {'event_date': '2026-07-30', 'body': 'Published &ldquo;Communication-efficient networking for distributed agentic AI: A systematic review of protocols, coordination, latency and energy consumption&rdquo; in <em>Computer Science</em> (Anatolian Science).'},
     {'event_date': '2026-05-01', 'body': 'Received the Graduate Research Excellence Award from the University of Energy and Natural Resources.'},
-    {'event_date': '2026-04-01', 'body': 'Co-authored &ldquo;Performance evaluation of post-quantum cryptography in IoT-based cyber-physical systems&rdquo; in <em>Cyber-Physical Systems</em>.'},
     {'event_date': '2026-03-01', 'body': 'Co-authored &ldquo;AI-driven demand response management in solar-powered smart grids: A review&rdquo; in the <em>International Journal of Smart Grid and Clean Energy</em>, 15(2), 92&ndash;107.'},
     {'event_date': '2026-02-01', 'body': 'Serving as a manuscript reviewer for the <em>Journal of Electrical Systems and Information Technology</em> (Springer Nature).'},
     {'event_date': '2026-01-01', 'body': 'Began the M.Phil. in Computer Engineering at the University of Energy and Natural Resources, researching topology-aware deep reinforcement learning for energy-efficient traffic engineering in software-defined networks.'},
@@ -122,7 +124,7 @@ PUBLICATIONS_JOURNAL = [
             'management in solar-powered smart grids: A review,&rdquo; <em>International Journal of Smart '
             'Grid and Clean Energy</em>, 15(2), 92&ndash;107.'
         ),
-        'pdf_url': '', 'doi_url': '', 'award_note': '', 'year': 2026,
+        'pdf_url': '', 'doi_url': 'https://doi.org/10.12720/sgce.15.2.92-107', 'award_note': '', 'year': 2026,
     },
     {
         'pub_id': 'J2',
@@ -132,7 +134,7 @@ PUBLICATIONS_JOURNAL = [
             'review,&rdquo; <em>Journal of Electrical Systems and Information Technology</em>, 13, '
             'Article 86.'
         ),
-        'pdf_url': '', 'doi_url': '', 'award_note': '', 'year': 2026,
+        'pdf_url': '', 'doi_url': 'https://doi.org/10.1186/s43067-026-00390-6', 'award_note': '', 'year': 2026,
     },
     {
         'pub_id': 'J3',
@@ -142,7 +144,7 @@ PUBLICATIONS_JOURNAL = [
             'systems using potential fields and handcrafted communication,&rdquo; <em>Discover '
             'Robotics</em>, 2, Article 25.'
         ),
-        'pdf_url': '', 'doi_url': '', 'award_note': '', 'year': 2026,
+        'pdf_url': '', 'doi_url': 'https://doi.org/10.1007/s44430-026-00039-z', 'award_note': '', 'year': 2026,
     },
     {
         'pub_id': 'J4',
@@ -152,7 +154,7 @@ PUBLICATIONS_JOURNAL = [
             'Kubernetes environments using eBPF network telemetry,&rdquo; <em>Journal in Computer Virology '
             'and Hacking Techniques</em>, 22, Article 89.'
         ),
-        'pdf_url': '', 'doi_url': '', 'award_note': '', 'year': 2026,
+        'pdf_url': '', 'doi_url': 'https://doi.org/10.1007/s11416-026-00671-8', 'award_note': '', 'year': 2026,
     },
     {
         'pub_id': 'J5',
@@ -162,7 +164,7 @@ PUBLICATIONS_JOURNAL = [
             'conditions,&rdquo; <em>International Journal of Computers and Applications</em>, 48(9), '
             '730&ndash;747.'
         ),
-        'pdf_url': '', 'doi_url': '', 'award_note': '', 'year': 2026,
+        'pdf_url': '', 'doi_url': 'https://doi.org/10.1080/1206212x.2026.2720756', 'award_note': '', 'year': 2026,
     },
     {
         'pub_id': 'J6',
@@ -171,7 +173,7 @@ PUBLICATIONS_JOURNAL = [
             'A. (2026). &ldquo;Performance evaluation of post-quantum cryptography in IoT-based '
             'cyber-physical systems,&rdquo; <em>Cyber-Physical Systems</em>, 1&ndash;28.'
         ),
-        'pdf_url': '', 'doi_url': '', 'award_note': '', 'year': 2026,
+        'pdf_url': '', 'doi_url': 'https://doi.org/10.1080/23335777.2026.2718708', 'award_note': '', 'year': 2026,
     },
     {
         'pub_id': 'J7',
@@ -181,7 +183,7 @@ PUBLICATIONS_JOURNAL = [
             'security,&rdquo; <em>Journal of Information Technology, Cybersecurity, and Artificial '
             'Intelligence</em>, 3(4), 135&ndash;148.'
         ),
-        'pdf_url': '', 'doi_url': '', 'award_note': '', 'year': 2026,
+        'pdf_url': '', 'doi_url': 'https://doi.org/10.70715/jitcai.2026.v3.i4.079', 'award_note': '', 'year': 2026,
     },
     {
         'pub_id': 'J8',
@@ -190,7 +192,7 @@ PUBLICATIONS_JOURNAL = [
             'distributed agentic AI: A systematic review of protocols, coordination, latency and energy '
             'consumption,&rdquo; <em>Anatolian Science &mdash; Journal of Computer Science</em>.'
         ),
-        'pdf_url': '', 'doi_url': 'https://doi.org/10.53770/bbd.2002408', 'award_note': '', 'year': 2026,
+        'pdf_url': '', 'doi_url': 'https://doi.org/10.53070/bbd.2002408', 'award_note': '', 'year': 2026,
     },
     {
         'pub_id': 'J9',
@@ -205,11 +207,11 @@ PUBLICATIONS_JOURNAL = [
     {
         'pub_id': 'J10',
         'citation': (
-            '<strong>Amponsah, C.</strong> &ldquo;Who bears the cost of fairness? Empirical evidence from a '
-            'cross-regional bias detection and mitigation pipeline in machine learning,&rdquo; <em>South '
-            'Asian Journal of AI</em>.'
+            'Bessa-Simons, L., <strong>Amponsah, C.</strong>, &amp; Kyiewu, B. (2026). &ldquo;Who bears '
+            'the cost of fairness? Empirical evidence from a cross-regional bias detection and mitigation '
+            'pipeline in machine learning,&rdquo; <em>SAP Social AI</em>, 2, 102.'
         ),
-        'pdf_url': '', 'doi_url': '', 'award_note': 'Accepted / In Press', 'year': 2026,
+        'pdf_url': '', 'doi_url': 'https://doi.org/10.62486/sai2026102', 'award_note': '', 'year': 2026,
     },
     {
         'pub_id': 'J11',
