@@ -231,8 +231,8 @@ PUBLICATIONS_CONFERENCE = [
             'Owusu, J., <strong>Amponsah, C.</strong>, Oppong-Asante, A., Twenewaa, M., Kyiewu, B., &amp; '
             'Bessa-Simons, L. (2026). &ldquo;Deep reinforcement learning for city-scale adaptive traffic '
             'signal coordination in mixed human&ndash;autonomous road networks,&rdquo; 2026 IEEE Global '
-            'Emerging Technologies Conference (IEEE&ndash;iGET), Irvine, California, United States, '
-            'October 2026.'
+            'Emerging Technologies Conference (IEEE&ndash;iGET): Empowering Future Engineers, '
+            'Irvine, California, United States, October 21&ndash;25, 2026.'
         ),
         'pdf_url': '', 'doi_url': '', 'award_note': '', 'year': 2026,
     },
